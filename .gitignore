@@ -1,0 +1,17 @@
+# Dependencies
+contracts/node_modules/
+frontend/node_modules/
+
+# Builds
+contracts/artifacts/
+contracts/cache/
+frontend/out/
+frontend/.next/
+
+# Env
+.env
+contracts/.env
+frontend/.env
+
+# OS
+.DS_Store
