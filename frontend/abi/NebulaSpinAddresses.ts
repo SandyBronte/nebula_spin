@@ -1,0 +1,14 @@
+export const NebulaSpinAddresses = {
+  "31337": {
+    "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "chainId": 31337,
+    "chainName": "localhost"
+  },
+  "11155111": {
+    "address": "0xc00bc3B48b259291398005CdcE914C89975b7984",
+    "chainId": 11155111,
+    "chainName": "sepolia"
+  }
+} as const;
+
+
